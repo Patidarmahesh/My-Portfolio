@@ -1,0 +1,6 @@
+{
+  "name": "Aman Portfolio",
+  "description": "A fully responsive, modern, and pixel-perfect portfolio website of Aman, a MERN Stack Developer, built using React, Tailwind CSS, and Framer Motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
